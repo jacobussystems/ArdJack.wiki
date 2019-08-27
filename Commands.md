@@ -37,5 +37,5 @@
 # Command Usage
 
 Commands may be combined on one line using the 'command separator' (by default a semi-colon ';'), e.g.
-    activate udp0 ; send udp0 Hi!
+`activate udp0 ; send udp0 Hi!`
 
