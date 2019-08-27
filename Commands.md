@@ -6,7 +6,13 @@
 
 ## CONFIGURE
 
+## CONNECTION
+
 ## DEACTIVATE
+
+## DEFINE
+
+## DELAY
 
 ## DELETE
 
@@ -16,8 +22,17 @@
 
 ## HELP
 
+## NET
+
+## REPEAT
+
+## RESET
+
 ## SEND
 
+## SET
+
+## VERBOSITY
 
 # Command Usage
 
