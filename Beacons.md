@@ -43,3 +43,10 @@ The Beacon repeats the same action(s) every `Interval` milliseconds.
 | `Text` | Text to output. | | String | | |
 | `TimeFormat` | Time format (when 'Text' contains "[time]"). | | String | | |
 
+
+## Implementation
+
+| Class | Source files |
+| --- | --- |
+| `Beacon` | Beacon.h <br/> Beacon.cpp |
+
