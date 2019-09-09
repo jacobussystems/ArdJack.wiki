@@ -1,6 +1,6 @@
 # User Objects
 
-User Objects are named objects created by User commands when the application is running.
+User Objects are named objects created by User commands when ArdJack is running.
 
 
 ## Object Types
@@ -14,7 +14,7 @@ User Objects are named objects created by User commands when the application is 
 ### Connections
 
 
-### Data Logegrs
+### Data Loggers
 
 
 ### Devices
