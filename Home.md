@@ -1,1 +1,1 @@
-Welcome to the IoTJackAC1 wiki!
+Welcome to the ArdJack wiki!
