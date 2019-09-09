@@ -30,9 +30,9 @@ User Objects are named objects created by User commands when ArdJack is running.
 
 See the *Commands* Wiki entry for more info about:
 
-# ACTIVATE - Activate one or more objects.
-# ADD - Add an object.
-# DEACTIVATE - Activate one or more objects.
-# DELETE - Activate one or more objects.
-# DISPLAY - Display one or more objects.
+* ACTIVATE - Activate one or more objects.
+* ADD - Add an object.
+* DEACTIVATE - Activate one or more objects.
+* DELETE - Activate one or more objects.
+* DISPLAY - Display one or more objects.
 
