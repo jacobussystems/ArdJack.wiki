@@ -1,19 +1,22 @@
 <sub>
-[[Beacons|Beacons]] <br/>
-[[Bridges|Bridges]] <br/>
-[[Commands|Commands]] <br/>
+[[Beacons|Beacons]]
+
+[[Bridges|Bridges]]
+
+[[Commands|Commands]]
+
 [[Connections|Connections]] <br/>
 [[Data-Loggers|Data Loggers]] <br/>
 [[Devices|Devices]] <br/>
-[[Device-Operations|Device Operations]] -
-[[Filters|Filters]] -
-[[Getting-Started|Getting Started]] -
-[[Introduction|Introduction]] -
-[[Messages|Messages]] -
-[[Parts|Parts]] -
-[[Routing|Routing]] -
-[[Settings|Settings]] -
-[[Shields|Shields]] -
-[[User-Objects|User Objects]] -
+[[Device-Operations|Device Operations]] <br/>
+[[Filters|Filters]] <br/>
+[[Getting-Started|Getting Started]] <br/>
+[[Introduction|Introduction]] <br/>
+[[Messages|Messages]] <br/>
+[[Parts|Parts]] <br/>
+[[Routing|Routing]] <br/>
+[[Settings|Settings]] <br/>
+[[Shields|Shields]] <br/>
+[[User-Objects|User Objects]] <br/>
 [[User-Parts|User Parts]]
 </sub>
