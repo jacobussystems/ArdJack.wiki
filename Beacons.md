@@ -1,4 +1,4 @@
-<font size="9pt">
+<font size="8pt">
 [[Beacons|Beacons]] -
 [[Bridges|Bridges]] -
 [[Commands|Commands]] -
