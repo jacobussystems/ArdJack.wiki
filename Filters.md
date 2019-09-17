@@ -30,7 +30,7 @@ The `MaxInterval` allows an automatic 'flush' to ensure that notifications are s
 
 Commands | Description
 --- | ---
-`add Filter Filter1` <br/> `configure filter1 mindiff=40` <br/> `display filter1` <br/> `configure dev0.ai filter=filter1` | Create a Filter called `filter1`, configure it, display it, and use it with all analog inputs for Device `dev0`. <br> Changes to `dev0`'s analog inputs will only be notified via its `Output` Connection when the value difference is `MinDiff` or more (relative to the last notified value), or when the `maxInterval` is reached (from the time of the last notification).
+`add Filter Filter1` <p> `configure filter1 mindiff=40` <p> `display filter1` <p> `configure dev0.ai filter=filter1` | Create a Filter called `filter1`, configure it, display it, and use it with all analog inputs for Device `dev0`. <p> Changes to `dev0`'s analog inputs will only be notified via its `Output` Connection when the value difference is `MinDiff` or more (relative to the last notified value), or when the `maxInterval` is reached (from the time of the last notification).
 `configure dev0.ai filter=` | Remove filters from all analog inputs for Device `dev0`.
 
 
