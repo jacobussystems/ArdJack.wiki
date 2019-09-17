@@ -1,4 +1,4 @@
-# Shields
+# [[shield.png | width=100px | alt=Shield]] Shields
 
 A 'Shield' is a user object that allows a Device's Parts to be changed to correspond to those of a shield added to an Arduino board.
 

@@ -1,4 +1,4 @@
-# Routing
+# [[route.png | width=100px | alt=Route]] Routing
 
 The purpose of routing is to route messages arriving at a Connection to the required target, for example they may be executed as an ArdJack command or passed to a Device as a Device request.
 

@@ -1,4 +1,4 @@
-# Messages
+# [[message.png | width=100px | alt=Message]] Messages
 
 Text lines received by an ArdJack Connection are termed 'Messages', and ArdJack supports the following two message formats.
 

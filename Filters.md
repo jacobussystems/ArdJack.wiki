@@ -1,4 +1,4 @@
-# Filters
+# [[filter.png | width=100px | alt=Filter]] Filters
 
 A 'Filter' is a user object for signal filtering, used to debounce digital inputs, or slow the data rate of analog inputs (also known as 'throttling').
 
