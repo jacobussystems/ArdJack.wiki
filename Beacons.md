@@ -51,7 +51,7 @@ The Beacon repeats the same action(s) every `Interval` milliseconds.
 Property | Description | Default value | Type | Unit
 --- | --- | --- | --- | ---
 `Command` | ArdJack command to execute at every output time. | - | String | -
-`DateFormat` | Date format (when `Text` contains `[date]`). | `` | String | -
+`DateFormat` | Date format (when `Text` contains `[date]`). | `dd MM yyyy` | String | -
 `Interval` | Cycle interval. | 1000 | Integer | `ms`
 `Part` | Part to output to (when `Target` is a Device). | - | String | -
 `Target` | Target object (name of a Connection or Device). | - | String | -
