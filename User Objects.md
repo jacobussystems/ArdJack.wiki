@@ -1,4 +1,4 @@
-# User Objects
+# [[object.png | width=100px | alt=User Object]] User Objects
 
 User Objects are named objects created by User commands when ArdJack is running.
 

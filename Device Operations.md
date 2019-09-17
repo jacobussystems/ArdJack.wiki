@@ -1,4 +1,4 @@
-# Device Operations
+# [[device.png | width=100px | alt=Device]] Device Operations
 
 These are operations executed by a Device, initiated when either:
 

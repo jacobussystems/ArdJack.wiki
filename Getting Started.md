@@ -1,4 +1,4 @@
-# Getting Started
+# [[tutorial.png | width=100px | alt=Tutorial]] Getting Started
 
 ArdJack is an Arduino application intended to help embedded / SBC developers who work with Arduinos.
 
