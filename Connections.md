@@ -1,4 +1,4 @@
-# Connections
+# [[connection.png | width=100px | alt=Connection]] Connections
 
 A 'Connection' is a user object that allows input and/or output from external things / devices.
 

@@ -1,4 +1,4 @@
-# Beacons
+# [[beacon.png | width=100px | alt=Beacon]] Beacons
 
 A 'Beacon' is a user object that outputs via various means at a regular interval.
 

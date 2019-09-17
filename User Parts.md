@@ -1,4 +1,4 @@
-# User Parts
+# [[part.png | width=100px | alt=Part]] User Parts
 
 'User Parts' are `Parts` that require additional code support, e.g.
 

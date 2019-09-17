@@ -1,4 +1,4 @@
-# Commands
+# [[command.png | width=100px | alt=Command]] Commands
 
 ## ACTIVATE
 

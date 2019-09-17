@@ -1,4 +1,4 @@
-# Data Loggers
+# [[datalogger.png | width=100px | alt=DataLogger]] Data Loggers
 
 A 'Data Logger' is a user object that defines a background data logging activity to copy incoming data from a `Device` to a `Connection`.
 

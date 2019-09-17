@@ -1,4 +1,4 @@
-# Bridges
+# [[bridge.png | width=100px | alt=Bridge]] Bridges
 
 [[File:bridge.png|Bridge]]
 

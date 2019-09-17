@@ -1,4 +1,4 @@
-# Devices
+# [[device.png | width=100px | alt=Device]] Devices
 
 A 'Device' is a user object that represents things/devices connected directly or indirectly to the board or device running ArdJack.
 

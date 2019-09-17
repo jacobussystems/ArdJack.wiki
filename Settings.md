@@ -1,4 +1,4 @@
-# Settings
+# [[settings.png | width=100px | alt=Settings]] Settings
 
 ArdJack has various user-modifiable settings, listed below.
 

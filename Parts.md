@@ -1,4 +1,4 @@
-# Parts
+# [[part.png | width=100px | alt=Part]] Parts
 
 Each Device has 'Parts', for example one Part for each analog or digital input or output, button, switch or LED.
 
