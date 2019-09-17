@@ -1,10 +1,7 @@
 <sub>
-[[Beacons|Beacons]]
-
-[[Bridges|Bridges]]
-
-[[Commands|Commands]]
-
+[[Beacons|Beacons]] <br/>
+[[Bridges|Bridges]] <br/>
+[[Commands|Commands]] <br/>
 [[Connections|Connections]] <br/>
 [[Data-Loggers|Data Loggers]] <br/>
 [[Devices|Devices]] <br/>
