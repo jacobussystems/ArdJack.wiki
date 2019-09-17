@@ -1,6 +1,6 @@
 # Bridges
 
-[[File:images/bridge.png|Bridge]]
+[[File:bridge.png|Bridge]]
 
 A 'Bridge' is a user object that connects two `Connections`, so that data read from one is copied to the other and vice versa. 
 
