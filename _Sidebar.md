@@ -1,10 +1,10 @@
 <sub>
-[[Beacons|Beacons]] -
-[[Bridges|Bridges]] -
-[[Commands|Commands]] -
-[[Connections|Connections]] -
-[[Data-Loggers|Data Loggers]] -
-[[Devices|Devices]] -
+[[Beacons|Beacons]] <br/>
+[[Bridges|Bridges]] <br/>
+[[Commands|Commands]] <br/>
+[[Connections|Connections]] <br/>
+[[Data-Loggers|Data Loggers]] <br/>
+[[Devices|Devices]] <br/>
 [[Device-Operations|Device Operations]] -
 [[Filters|Filters]] -
 [[Getting-Started|Getting Started]] -
