@@ -1,7 +1,5 @@
 # [[bridge.png | width=100px | alt=Bridge]] Bridges
 
-[[File:bridge.png|Bridge]]
-
 A 'Bridge' is a user object that connects two `Connections`, so that data read from one is copied to the other and vice versa. 
 
 A direction is specified, so that the transfer is bidirectional, or unidirectional from `Object1` to `Object2`, or unidirectional from `Object2` to `Object1`.
