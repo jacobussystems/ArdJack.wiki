@@ -1,4 +1,4 @@
-<font size="8pt">
+<sub>
 [[Beacons|Beacons]] -
 [[Bridges|Bridges]] -
 [[Commands|Commands]] -
@@ -16,7 +16,7 @@
 [[Shields|Shields]] -
 [[User-Objects|User Objects]] -
 [[User-Parts|User Parts]]
-</font>
+</sub>
 
 ---
 
