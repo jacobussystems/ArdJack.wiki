@@ -94,6 +94,8 @@ Command | Description
 
 Define a macro.
 
+Macros usually contain ArdJack command lines, and are executed by just typing their name as a command.
+
 **Syntax**
 
 `DEFINE name contents`
@@ -108,7 +110,9 @@ Argument | Description | Default value | Type
 Command | Description
 --- | ---
 `define m1 net wifi0 scan` | Define a macro called `m1` which scans for WiFi networks.
+`m1` | Execute macro `m1`.
 &#124; `define m2 udp0 ; wifi0` | Define a macro called `m2` which displays user objects `udp0` and `wifi0`.
+`m2` | Execute macro `m2`.
 
 The second example uses `|`, the default `OneCommandPrefix` (see [[Settings|Settings]]), to ensure that it is treated as one DEFINE command (and not the command `define m2 udp0` followed by the command `wifi0`).
 
