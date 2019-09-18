@@ -18,3 +18,4 @@ By default ArdJackW creates a Device called `win` (from class `WinDevice`), whic
 
 It also creates a Device called `vell0` for a Vellerman K8055D USB board.
 
+
