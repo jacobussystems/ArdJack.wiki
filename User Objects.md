@@ -28,6 +28,6 @@ See the Wiki entries for more about each object type.
 * DISPLAY - Display one or more objects.
 * NET - Execute additional Network-specific commands.
 * SEND - send text via a Connection.
-* 
+ 
 See [[Commands|Commands]] for more about each command.
 
