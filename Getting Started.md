@@ -2,8 +2,6 @@
 
 ArdJack is an Arduino application intended to help embedded / SBC developers who work with Arduinos.
 
-The application is complete, in the sense that it should compile, link, upload and run on an Arduino IDE-compatible board with at least 32KB of SRAM.  This assumes the required Arduino libraries are installed (see below).
-
 ArdJack has been tested on the following products:
 
 * `Arduino MKR1010`.
@@ -12,9 +10,14 @@ ArdJack has been tested on the following products:
 * `SparkFun RedBoard Turbo`.
 * `Arduino Due` (no WiFi).
 
-The code is developed using Visual Studio 2019 with Visual Micro, and while it is usable in the Arduino IDE (1.8.10), most testing has been done with VS.
+The code is 'normal Arduino' C++, developed using Visual Studio 2019 with Visual Micro.  While it is usable in the Arduino IDE (1.8.10), most testing has been done with VS.
 
-Most debugging has been in another open-source application, `ArdJackW` ([[ArdJackW|ArdJackW]]).  This uses most of the ArdJack code and user commands etc. but runs on a PC as a Windows console application.
+The application is complete, in the sense that it should compile, link, upload and run on an Arduino IDE-compatible board with at least 32KB of SRAM.  This assumes that:
+
+* The required Arduino libraries are installed (see below).
+* You've made any necessary changes to the Visual Studio solution and project files if you're using them, e.g. the Include folders. (You could also just start in VS from the source C++ files.)
+
+Most debugging has been using another open-source application, `ArdJackW` (the source is in the `ArdJackW` folder), in Visual Studio.  ArdJackW uses most of the ArdJack code and user commands etc., but runs on a PC as a Windows console application.  See the `ArdJackW` Wiki entry for more information.
 
 
 ## Customisation
@@ -28,7 +31,7 @@ The code can be customised by:
 
 ## Arduino Libraries
 
-The Arduino libraries required depend on the settings of #defines etc., see Customisation above, but include:
+The Arduino libraries required depend on the settings of #defines etc., see Customisation above, but may include:
 
 * Adafruit_NeoPixel (https://github.com/adafruit/Adafruit_NeoPixel)
 * Ethernet
