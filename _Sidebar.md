@@ -5,6 +5,7 @@
 [[Connections|Connections]] <br/>
 [[Data-Loggers|Data Loggers]] <br/>
 [[Devices|Devices]] <br/>
+[[Device-Codecs|Device Codecs]] <br/>
 [[Device-Operations|Device Operations]] <br/>
 [[Filters|Filters]] <br/>
 [[Getting-Started|Getting Started]] <br/>

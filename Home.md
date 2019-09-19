@@ -12,6 +12,8 @@ Welcome to the ArdJack wiki!
 
 [[Devices|Devices]]
 
+[[Device-Codecs|Device Codecs]]
+
 [[Device-Operations|Device Operations]]
 
 [[Filters|Filters]]

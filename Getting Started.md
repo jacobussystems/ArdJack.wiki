@@ -24,7 +24,8 @@ Most debugging has been using another open-source application, `ArdJackW` (the s
 
 The code can be customised by:
 
-* Adjusting various #defines at the top of file `Globals.h`.
+* Modifying the startup code in file `ArdJack.ino`, especially in the `StartupCommands` method. 
+* Adjusting the various #defines at the top of file `Globals.h`.
 * Modifying the board-dependent logic in file `DetectBoard.h`.
 * Modifying and/or subclassing any C++ class.
 
