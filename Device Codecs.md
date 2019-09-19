@@ -13,7 +13,7 @@
 
 For efficiency (reduced message lengths), ArdJack decodes/encodes messages in the following situations:
 
-* It decodes received Device Requests to extract the [Device Operations}(Device-Operations).
+* It decodes received Device Requests to extract the [Device Operations](Device-Operations).
 * It encodes a Device Operation when sending a Device Response.
 
 The current default Device Codec (`DeviceCodec1`) is very simple, and just shortens some operations to a single character as follows:
