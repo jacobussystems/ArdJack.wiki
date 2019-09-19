@@ -1,37 +1,37 @@
 Welcome to the ArdJack wiki!
 
-[[Beacons|Beacons]]
+[Beacons](Beacons)
 
-[[Bridges|Bridges]]
+[Bridges](Bridges)
 
-[[Commands|Commands]]
+[Commands](Commands)
 
-[[Connections|Connections]]
+[Connections](Connections)
 
-[[Data-Loggers|Data Loggers]]
+[Data-Loggers](Data Loggers)
 
-[[Devices|Devices]]
+[Devices](Devices)
 
-[[Device-Codecs|Device Codecs]]
+[Device-Codecs](Device Codecs)
 
-[[Device-Operations|Device Operations]]
+[Device-Operations](Device Operations)
 
-[[Filters|Filters]]
+[Filters](Filters)
 
-[[Getting-Started|Getting Started]]
+[Getting-Started](Getting Started)
 
-[[Introduction|Introduction]]
+[Introduction](Introduction)
 
-[[Messages|Messages]]
+[Messages](Messages)
 
-[[Parts|Parts]]
+[Parts](Parts)
 
-[[Routing|Routing]]
+[Routing](Routing)
 
-[[Settings|Settings]]
+[Settings](Settings)
 
-[[Shields|Shields]]
+[Shields](Shields)
 
-[[User-Objects|User Objects]]
+[User-Objects](User Objects)
 
-[[User-Parts|User Parts]]
+[User-Parts](User Parts)

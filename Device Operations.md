@@ -2,10 +2,10 @@
 
 These are operations executed by a Device, initiated when either:
 
-* The User enters a DEVICE command (see [[Commands|Commands]]).
-* A Connection receives a message and one of its Routes passes it to a Device as a Device Request (see [[Routing|Routing]]).
+* The User enters a DEVICE command (see [Commands](Commands)).
+* A Connection receives a message and one of its Routes passes it to a Device as a Device Request (see [Routing](Routing)).
 
-The input messages, and any messages sent as Device Responses, are encoded by the default Device Codec - see [[Device-Codecs|Device Codecs]].
+The input messages, and any messages sent as Device Responses, are encoded by the default Device Codec - see [Device Codecs](Device-Codecs).
 
 The `Examples` show the first case, a DEVICE command, using Device `ard`.
 

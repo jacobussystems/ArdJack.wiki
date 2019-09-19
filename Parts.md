@@ -16,7 +16,7 @@ The Part types include:
 * Potentiometers.
 * Temperature sensors.
 
-Parts requiring specialised code are implemented as `User Parts`.  These are handled identically to Parts in ArdJack commands, but are implemented by additional classes in the code - see [[User Parts|User-Parts]].
+Parts requiring specialised code are implemented as `User Parts`.  These are handled identically to Parts in ArdJack commands, but are implemented by additional classes in the code - see [User Parts](User-Parts).
 
 
 ## Configuration

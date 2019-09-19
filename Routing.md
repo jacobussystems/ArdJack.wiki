@@ -2,11 +2,11 @@
 
 The purpose of routing is to route messages arriving at a Connection to the required target, for example they may be executed as an ArdJack command or passed to a Device as a Device request.
 
-All text lines received by an ArdJack Connection are termed 'Messages', and ArdJack currently supports two message formats - see [[Messages|Messages]].
+All text lines received by an ArdJack Connection are termed 'Messages', and ArdJack currently supports two message formats - see [Messages](Messages).
 
 When a Connection is created in ArdJack it is given the following default `Commands` Route:
 
-* For Format 0 messages, if the message passes the `Text` filter it is passed to the Command Interpreter via the global Command Buffer. The Route's `Text` filter defaults to operation `StartsWith` and text set to ArdJack's `DevicePrefix` setting, '$cc:' (see [[Settings|Settings]]) but these settings may be changed later in code or via ArdJack commands.
+* For Format 0 messages, if the message passes the `Text` filter it is passed to the Command Interpreter via the global Command Buffer. The Route's `Text` filter defaults to operation `StartsWith` and text set to ArdJack's `DevicePrefix` setting, '$cc:' (see [Settings](Settings)) but these settings may be changed later in code or via ArdJack commands.
 
 * For Format 1 messages, if the message header has a `Type` part and it's set to 'command' (so the minimum header is `[type=command]`, the message is passed to the Command Interpreter via the global Command Buffer.
  
@@ -16,7 +16,7 @@ Each Route comprises a FILTER and a TARGET.
 ## Filters
 
 * Each input message is analysed and filtered to test if it can be handled by the Route.
-* If a message starts with '[', it's assumed to be in Message Format 1, otherwise Message Format 0 - see [[Messages|Messages]].
+* If a message starts with '[', it's assumed to be in Message Format 1, otherwise Message Format 0 - see [Messages](Messages).
 * Format 0 messages are handled by the `Text` filter.
 * Format 1 messages are handled by the `From`, `To`, `Type` and `Body` filters.
  

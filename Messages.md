@@ -11,7 +11,7 @@ The message text may include a part intended for filtering, e.g. a prefix:
 
 	$cc: body
 
-The default `Commands` Route (see [[Routing|Routing]]) is initially setup with operation `StartsWith` and text equal to the ArdJack `CommandPrefix` setting, '$cc:' (see [[Settings|Settings]]), so it's effectively a filter on message prefix.
+The default `Commands` Route (see [Routing](Routing)) is initially setup with operation `StartsWith` and text equal to the ArdJack `CommandPrefix` setting, '$cc:' (see [Settings](Settings)), so it's effectively a filter on message prefix.
 
 *Example Messages in Format 0*
 

@@ -4,7 +4,7 @@ A 'Connection' is a user object that allows input and/or output from external th
 
 Connections are line-based, and are typically used to pass commands or data lines.
 
-Typically, text received via a Connection is treated as a command if it begins with the Command Prefix, or as a Device command if it begins with a Prefix including the Device name - these are configured via the 'Routes' of each Connection (see the [[Routing|Routing]]).
+Typically, text received via a Connection is treated as a command if it begins with the Command Prefix, or as a Device command if it begins with a Prefix including the Device name - these are configured via the 'Routes' of each Connection (see the [Routing](Routing)).
 
 The Command Prefix defaults to '$cc:' but can be changed - see the SET and DISPLAY commands.
 

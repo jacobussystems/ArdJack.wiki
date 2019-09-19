@@ -6,7 +6,7 @@ Device types include:
 
 * `ArduinoDevice` - controls the Arduino IDE-compatible board/device that ArdJack is running on.
 
-Each Device has `Parts`, for example one Part for each analog or digital input, output, button, switch or LED, and ArdJack includes various ways of reading input Parts and controlling output Parts - see [[Parts|Parts]].
+Each Device has `Parts`, for example one Part for each analog or digital input, output, button, switch or LED, and ArdJack includes various ways of reading input Parts and controlling output Parts - see [Parts](Parts).
 
 All Devices have the Configuration properties shown below, and some types have additional properties (see the Wiki entry for each Device type). 
 

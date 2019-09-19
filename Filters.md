@@ -2,7 +2,7 @@
 
 A 'Filter' is a user object for signal filtering, used to debounce digital inputs, or slow the data rate of analog inputs (also known as 'throttling').
 
-Filters are used when a Device is sending change notifications via its output Connection - see the SUBSCRIBE and UNSUBSCRIBE Device operations in  [[Device Operations|Device-Operations]].
+Filters are used when a Device is sending change notifications via its output Connection - see the SUBSCRIBE and UNSUBSCRIBE Device operations in  [Device Operations](Device-Operations).
 
 
 ## Interacting with Filters

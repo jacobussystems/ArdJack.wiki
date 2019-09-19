@@ -114,7 +114,7 @@ Command | Description
 &#124; `define m2 udp0 ; wifi0` | Define a macro called `m2` which displays user objects `udp0` and `wifi0`.
 `m2` | Execute macro `m2`.
 
-The second example uses `|`, the default `OneCommandPrefix` (see [[Settings|Settings]]), to ensure that it is treated as one DEFINE command (and not the command `define m2 udp0` followed by the command `wifi0`).
+The second example uses `|`, the default `OneCommandPrefix` (see [Settings](Settings)), to ensure that it is treated as one DEFINE command (and not the command `define m2 udp0` followed by the command `wifi0`).
 
 
 ## DELAY
@@ -161,7 +161,7 @@ Command | Description
 
 ## DEVICE
 
-Execute a Device operation on the specified `Device` - see [[Device Operations|Device-Operations]].
+Execute a Device operation on the specified `Device` - see [Device Operations](Device-Operations).
 
 **Syntax**
 
@@ -297,7 +297,7 @@ Command | Description
 
 ## SET
 
-Sets an ArdJack setting (see [[Settings|Settings]]).
+Sets an ArdJack setting (see [Settings](Settings)).
 
 **Syntax**
 
@@ -339,12 +339,12 @@ Command | Description
 
 Command arguments are separated by one or more spaces.
 
-Multiple commands may be combined on a line using the `CommandSeparator` setting, which defaults to ';' (a semicolon) - see [[Settings|Settings]].
+Multiple commands may be combined on a line using the `CommandSeparator` setting, which defaults to ';' (a semicolon) - see [Settings](Settings).
 E.g.
 
 `activate udp0 ; send udp0 Hi!`
 
-In some situations the `OneCommandPrefix` setting (which defaults to `|` - see [[Settings|Settings]]) is needed to ensure that a command line is interpreted as intended, for example consider the command line:
+In some situations the `OneCommandPrefix` setting (which defaults to `|` - see [Settings](Settings)) is needed to ensure that a command line is interpreted as intended, for example consider the command line:
 
 `|define m2 udp0 ; wifi0`
 
