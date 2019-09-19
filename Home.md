@@ -8,17 +8,17 @@ Welcome to the ArdJack wiki!
 
 [Connections](Connections)
 
-[Data-Loggers](Data Loggers)
+[Data Loggers](Data-Loggers)
 
 [Devices](Devices)
 
-[Device-Codecs](Device Codecs)
+[Device Codecs](Device-Codecs)
 
-[Device-Operations](Device Operations)
+[Device Operations](Device-Operations)
 
 [Filters](Filters)
 
-[Getting-Started](Getting Started)
+[Getting Started](Getting-Started)
 
 [Introduction](Introduction)
 
@@ -32,6 +32,6 @@ Welcome to the ArdJack wiki!
 
 [Shields](Shields)
 
-[User-Objects](User Objects)
+[User Objects](User-Objects)
 
-[User-Parts](User Parts)
+[User Parts](User-Parts)
