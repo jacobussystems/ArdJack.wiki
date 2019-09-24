@@ -44,7 +44,7 @@ The code can be customised by:
 
 ## Arduino Libraries
 
-The Arduino libraries required depend on the settings of #defines etc., see Customisation above, but may include:
+The Arduino libraries required depend on the settings of `#defines` etc., see Customisation above, but may include:
 
 * Adafruit_NeoPixel (https://github.com/adafruit/Adafruit_NeoPixel)
 * Ethernet

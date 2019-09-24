@@ -221,6 +221,21 @@ Command | Description
 `help` | Display the available commands.
 
 
+## MEM
+
+Display memory information.
+
+**Syntax**
+
+`MEM`
+
+**Examples**
+
+Command | Description
+--- | ---
+`mem` | Display memory info.
+
+
 ## NET
 
 Execute a network command using the specified `NetworkInterface` object.
